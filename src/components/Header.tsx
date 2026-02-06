@@ -5,7 +5,7 @@ export const Header = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
                 <div className="flex items-center gap-2">
                     <img src="/favicon.png" alt="Renty Logo" className="w-8 h-8" />
-                    <h1 className="text-xl font-bold text-gray-900">Renty</h1>
+                    <a href="/" className="text-xl font-bold text-gray-900">Renty</a>
                 </div>
                 <nav>
                     <button className="text-sm font-medium text-gray-500 hover:text-gray-900">Log in</button>
